@@ -1,0 +1,10 @@
+# Ignore environment files
+.env
+.env.local
+.env.*
+!.env.example
+
+# Python virtual environment
+.venv/
+venv/
+env/
